@@ -1,0 +1,87 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.landing {
+    display: flex;
+    flex-direction: column;
+    /*
+    flex-direction: define la **dirección en la que se organizan los elementos flex** dentro de un contenedor.
+    */
+    min-height: 100vh;
+}
+
+header {
+    background-color: #2a6f97;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #61a5c2;
+    flex: 1;
+    padding: 40px;
+    text-align: center;
+}
+
+.hero-contenido {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.hero button {
+    padding: 10px 20px;
+    margin-top: 15px;
+    border: none;
+    background-color: #2a6f97;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hero button:hover {
+    background-color: #1f4e66;
+}
+
+main {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.info {
+    background-color: white;
+    padding: 20px;
+    border: 2px solid #2a6f97;
+    border-radius: 8px;
+    width: 300px;
+    margin: 10px;
+    box-sizing: border-box;
+}
+
+footer {
+    background-color: #2a6f97;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

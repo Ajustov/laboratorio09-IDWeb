@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 20px;
+}
+
+.contenedor {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    /* 
+    flex-wrap: wrap permite que, si hay demasiadas cajas en una fila,
+    las que no quepan se muevan automáticamente a la siguiente línea.
+    Esto evita que las cajas se achiquen demasiado o salgan del margen de la página.
+    */
+    margin-top: 20px;
+}
+
+.caja {
+    background-color: #ffffff;
+    border: 2px solid #378a3a;
+    border-radius: 7px;
+    padding: 20px;
+    margin: 10px;
+    width: 250px;
+    box-shadow: 5px 5px 10px rgba(0, 85, 25, 0.5);
+}
+
+.caja h2 {
+    color: #0a490c;
+    margin-bottom: 10px;
+}
+
+
+
+

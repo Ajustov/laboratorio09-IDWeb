@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    /* 
+    grid-template-columns: define el **número y tamaño de las columnas** en un grid.
+    Se pueden usar valores fijos (px), porcentajes (%), fr (fracciones del espacio disponible) o combinaciones.
+    */
+    gap: 15px;
+    /* 
+    gap: define el **espacio entre filas y columnas** en un grid o flex container.
+    */
+}
+
+.imagen {
+    padding: 10px;
+    border: 2px solid #378a3a;
+    border-radius: 8px;
+    box-sizing: border-box;
+    background-color: #fff;
+    text-align: center;
+}
+
+.imagen img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    display: block;
+}
